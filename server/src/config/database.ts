@@ -8,6 +8,7 @@ const DB_PATH = process.env.TEST_DB_PATH ?? path.join(__dirname, '../../restaura
 const db = new Database(DB_PATH);
 
 db.pragma('journal_mode = WAL');
+
 db.pragma('foreign_keys = ON');
 
 const schema = `
