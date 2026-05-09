@@ -1,0 +1,196 @@
+:root {
+  --gold: #c9a84c;
+  --gold-light: #e2c97e;
+  --dark-navy: #1a1a2e;
+  --charcoal: #2d2d44;
+  --off-white: #fafaf7;
+  --text-muted-custom: #6c757d;
+}
+
+body {
+  background-color: var(--off-white);
+  font-family: 'Georgia', serif;
+  color: #2d2d2d;
+}
+
+.navbar-brand-custom {
+  font-size: 1.4rem;
+  letter-spacing: 0.12em;
+  color: var(--gold) !important;
+  text-transform: uppercase;
+  font-weight: 400;
+}
+
+.navbar-dark-custom {
+  background-color: var(--dark-navy) !important;
+  border-bottom: 1px solid rgba(201, 168, 76, 0.3);
+}
+
+.hero-section {
+  background-image:
+    linear-gradient(to bottom, rgba(26, 26, 46, 0.72), rgba(26, 26, 46, 0.88)),
+    url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1600&q=80');
+  background-size: cover;
+  background-position: center;
+  min-height: 88vh;
+  display: flex;
+  align-items: center;
+}
+
+.hero-title {
+  font-size: clamp(2.4rem, 6vw, 4.5rem);
+  color: #fff;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 400;
+}
+
+.hero-divider {
+  width: 60px;
+  height: 2px;
+  background-color: var(--gold);
+  margin: 1.2rem auto;
+}
+
+.hero-subtitle {
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 1.1rem;
+  letter-spacing: 0.05em;
+}
+
+.btn-gold {
+  background-color: var(--gold);
+  color: var(--dark-navy);
+  border: none;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  font-family: 'Arial', sans-serif;
+  padding: 0.65rem 2rem;
+  transition: background-color 0.2s ease;
+}
+
+.btn-gold:hover {
+  background-color: var(--gold-light);
+  color: var(--dark-navy);
+}
+
+.btn-outline-gold {
+  background-color: transparent;
+  color: var(--gold);
+  border: 1px solid var(--gold);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  font-family: 'Arial', sans-serif;
+  padding: 0.65rem 2rem;
+  transition: all 0.2s ease;
+}
+
+.btn-outline-gold:hover {
+  background-color: var(--gold);
+  color: var(--dark-navy);
+}
+
+.section-divider {
+  width: 50px;
+  height: 1px;
+  background-color: var(--gold);
+  margin: 0.8rem auto 1.5rem;
+}
+
+.card-elegant {
+  border: 1px solid rgba(201, 168, 76, 0.2);
+  border-radius: 2px;
+  background-color: #fff;
+  transition: box-shadow 0.2s ease;
+}
+
+.card-elegant:hover {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.card-header-elegant {
+  background-color: var(--dark-navy);
+  color: var(--gold);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  border-radius: 0 !important;
+  padding: 0.85rem 1.25rem;
+}
+
+.table-elegant thead th {
+  background-color: var(--dark-navy);
+  color: var(--gold);
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-weight: 400;
+  border: none;
+}
+
+.table-elegant tbody tr:hover {
+  background-color: rgba(201, 168, 76, 0.04);
+}
+
+.page-title {
+  font-size: 1.8rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--dark-navy);
+  font-weight: 400;
+}
+
+.gold-text {
+  color: var(--gold);
+}
+
+.sidebar-nav .nav-link {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 0.88rem;
+  letter-spacing: 0.06em;
+  padding: 0.6rem 1rem;
+  border-left: 2px solid transparent;
+  transition: all 0.15s ease;
+}
+
+.sidebar-nav .nav-link:hover,
+.sidebar-nav .nav-link.active {
+  color: var(--gold);
+  border-left-color: var(--gold);
+  background-color: rgba(201, 168, 76, 0.08);
+}
+
+.form-control:focus {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 0.2rem rgba(201, 168, 76, 0.18);
+}
+
+.form-select:focus {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 0.2rem rgba(201, 168, 76, 0.18);
+}
+
+.about-section {
+  background-color: var(--dark-navy);
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.confirmation-box {
+  border: 1px solid var(--gold);
+  background: linear-gradient(135deg, rgba(201, 168, 76, 0.05), rgba(26, 26, 46, 0.03));
+}
+
+.reminder-badge {
+  background-color: rgba(201, 168, 76, 0.15);
+  color: var(--gold);
+  font-size: 0.75rem;
+  padding: 0.15rem 0.5rem;
+  border-radius: 10px;
+  border: 1px solid rgba(201, 168, 76, 0.3);
+}
+
+@media (max-width: 767px) {
+  .hero-section { min-height: 70vh; }
+}

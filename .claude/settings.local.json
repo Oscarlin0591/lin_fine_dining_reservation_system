@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(npx jest *)",
+      "Bash(dir \"C:\\\\Users\\\\25052\\\\OneDrive\\\\Documents\\\\Quinnipiac University Classwork\\\\Quinnipiac Spring 26 Semester\\\\SER330\\\\Final Project\\\\server\\\\node_modules\\\\better-sqlite3\" /s /b)",
+      "Bash(findstr \"\\\\.node\")",
+      "Bash(node -e \"require\\('./lib/database.js'\\)\")",
+      "Bash(Get-ChildItem *)",
+      "Bash(node -e \"const pkg = require\\('./node_modules/better-sqlite3/package.json'\\); console.log\\(pkg.version\\)\")",
+      "Bash(node node_modules/.bin/prebuild-install)",
+      "Bash(npx prebuild-install *)",
+      "Bash(node *)",
+      "Bash(npm test *)",
+      "Bash(npm run *)"
+    ]
+  }
+}
