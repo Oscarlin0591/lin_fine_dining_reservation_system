@@ -10,7 +10,7 @@ const HomePage: React.FC = () => {
       <section className="hero-section">
         <div className="container text-center px-4">
           <div className="hero-divider" />
-          <h1 className="hero-title">La Maison</h1>
+          <h1 className="hero-title">Lin Fine Dining</h1>
           <div className="hero-divider" />
           <p className="hero-subtitle mb-4">Fine Dining &bull; New Haven, Connecticut</p>
           <p className="text-white-50 mb-5" style={{ maxWidth: '480px', margin: '0 auto 2rem', fontSize: '0.95rem', lineHeight: '1.7' }}>

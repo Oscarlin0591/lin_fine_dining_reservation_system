@@ -59,7 +59,7 @@ const RegisterPage: React.FC = () => {
     <div className="d-flex align-items-center justify-content-center py-5" style={{ minHeight: '80vh' }}>
       <div className="w-100" style={{ maxWidth: '500px', padding: '0 1rem' }}>
         <div className="text-center mb-4">
-          <img src="/favicon.svg" alt="La Maison" width="42" height="42" />
+          <img src="/favicon.svg" alt="Lin Fine Dining" width="42" height="42" />
           <h1 className="page-title mt-3" style={{ fontSize: '1.3rem' }}>Create Account</h1>
           <div className="section-divider" />
         </div>

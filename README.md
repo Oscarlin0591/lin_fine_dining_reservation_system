@@ -1,4 +1,4 @@
-# La Maison — Restaurant Reservation System
+# Lin Fine Dining — Restaurant Reservation System
 
 A full-stack restaurant reservation system built for the SER330 final project at Quinnipiac University. Guests can browse availability and book tables online; restaurant hosts manage the floor through a dedicated dashboard.
 

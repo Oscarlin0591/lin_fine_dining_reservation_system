@@ -19,8 +19,8 @@ const Navbar: React.FC = () => {
     <nav className="navbar navbar-expand-lg navbar-dark-custom navbar-dark sticky-top">
       <div className="container">
         <Link className="navbar-brand navbar-brand-custom d-flex align-items-center gap-2" to="/">
-          <img src="/favicon.svg" alt="La Maison" width="28" height="28" />
-          La Maison
+          <img src="/favicon.svg" alt="Lin Fine Dining" width="28" height="28" />
+          Lin Fine Dining
         </Link>
 
         <button
